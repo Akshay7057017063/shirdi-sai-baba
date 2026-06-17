@@ -16,8 +16,8 @@ export default function BookingSection() {
           </p>
 
           <div className="mt-8 space-y-4">
-            <p className="font-semibold text-gray-700">📞 Phone: +91 XXXXX XXXXX</p>
-            <p className="font-semibold text-gray-700">💬 WhatsApp: +91 XXXXX XXXXX</p>
+            <p className="font-semibold text-gray-700">📞 Phone: +91 7057017063</p>
+            <p className="font-semibold text-gray-700">💬 WhatsApp: +91 7057017063</p>
             <p className="font-semibold text-gray-700">📍 Location: Shirdi, Maharashtra</p>
           </div>
         </div>

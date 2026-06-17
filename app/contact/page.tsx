@@ -15,12 +15,12 @@ export default function ContactPage() {
 
         <div className="mt-8 rounded-3xl bg-white p-8 shadow-md">
           <p className="text-gray-700">Address: Shirdi, Maharashtra, India</p>
-          <p className="mt-3 text-gray-700">Phone: +91 XXXXX XXXXX</p>
-          <p className="mt-3 text-gray-700">WhatsApp: +91 XXXXX XXXXX</p>
+          <p className="mt-3 text-gray-700">Phone: +91 7057017063</p>
+          <p className="mt-3 text-gray-700">WhatsApp: +91 7057017063</p>
           <p className="mt-3 text-gray-700">Email: info@example.com</p>
 
           <a
-            href="https://wa.me/91XXXXXXXXXX"
+            href="https://wa.me/917057017063"
             className="mt-6 inline-block rounded-full bg-green-600 px-7 py-3 font-semibold text-white hover:bg-green-700"
           >
             WhatsApp Enquiry
