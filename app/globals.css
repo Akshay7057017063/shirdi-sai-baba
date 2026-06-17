@@ -1,26 +1,186 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: #fff7ed;
+  color: #3b2414;
+}
+
+/* ─── Base Swiper Reset ─────────────────────────────────── */
+.swiper {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* ─── Hero / Banner Swiper ──────────────────────────────── */
+.swiper-button-next,
+.swiper-button-prev {
+  color: white !important;
+  width: 48px !important;
+  height: 48px !important;
+  border-radius: 9999px !important;
+  background: rgba(0, 0, 0, 0.4) !important;
+  backdrop-filter: blur(4px);
+  transition: background 0.3s ease;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background: rgba(0, 0, 0, 0.65) !important;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 20px !important;
+  font-weight: bold;
+}
+
+.swiper-pagination-bullet {
+  background: white !important;
+  opacity: 0.6 !important;
+  width: 10px !important;
+  height: 10px !important;
+  transition: opacity 0.3s, background 0.3s;
+}
+
+.swiper-pagination-bullet-active {
+  background: #ea580c !important;
+  opacity: 1 !important;
+  width: 24px !important;
+  border-radius: 9999px !important;
+}
+
+/* ─── Car / Product Swiper ──────────────────────────────── */
+.car-swiper {
+  width: 100%;
+  padding-bottom: 48px !important; /* space for pagination */
+}
+
+.car-swiper .swiper-slide {
+  height: auto;
+  align-items: stretch;
+}
+
+.car-swiper .swiper-slide img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+}
+
+.car-swiper .swiper-button-next,
+.car-swiper .swiper-button-prev {
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 9999px !important;
+  background: #ea580c !important;
+  color: white !important;
+  box-shadow: 0 10px 25px rgba(234, 88, 12, 0.35);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.car-swiper .swiper-button-next:hover,
+.car-swiper .swiper-button-prev:hover {
+  background: #c2410c !important;
+  transform: scale(1.08);
+}
+
+.car-swiper .swiper-button-next::after,
+.car-swiper .swiper-button-prev::after {
+  font-size: 15px !important;
+  font-weight: 900 !important;
+}
+
+.car-swiper .swiper-pagination-bullet {
+  background: #fb923c !important;
+  opacity: 0.45 !important;
+  width: 8px !important;
+  height: 8px !important;
+}
+
+.car-swiper .swiper-pagination-bullet-active {
+  background: #ea580c !important;
+  opacity: 1 !important;
+  width: 22px !important;
+  border-radius: 9999px !important;
+}
+
+/* ─── Responsive Breakpoints ────────────────────────────── */
+
+/* Mobile — up to 480px */
+@media (max-width: 480px) {
+  .car-swiper .swiper-button-next,
+  .car-swiper .swiper-button-prev {
+    display: none !important;
+  }
+
+  .car-swiper .swiper-slide img {
+    height: 180px;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 14px !important;
+  }
+}
+
+/* Tablet — 481px to 768px */
+@media (min-width: 481px) and (max-width: 768px) {
+  .car-swiper .swiper-button-next,
+  .car-swiper .swiper-button-prev {
+    display: none !important;
+  }
+
+  .car-swiper .swiper-slide img {
+    height: 200px;
+  }
+}
+
+/* Small Desktop — 769px to 1024px */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .car-swiper .swiper-slide img {
+    height: 240px;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 44px !important;
+    height: 44px !important;
+  }
+}
+
+/* Large Desktop — 1025px and above */
+@media (min-width: 1025px) {
+  .car-swiper .swiper-slide img {
+    height: 280px;
+  }
 }
